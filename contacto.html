@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - Pequeños Pasos</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Cabecera idéntica para mantener consistencia -->
+    <header>
+        <div class="logo">👶 Pequeños Pasos</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="index.html#productos">Productos</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+   
+    <main class="contenedor-contacto">
+        <h2>¿Tienes dudas o consultas?</h2>
+        <p class="subtitulo-contacto">Escríbenos y te responderemos lo antes posible con todo el amor del mundo.</p>
+
+        <form action="#" method="POST" class="formulario-contacto">
+            <div class="grupo-formulario">
+                <label for="nombre">Nombre de la mamá / papá / tutor:</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Ej. María López" required>
+            </div>
+
+            <div class="grupo-formulario">
+                <label for="email">Correo Electrónico:</label>
+                <input type="email" id="email" name="email" placeholder="ejemplo@correo.com" required>
+            </div>
+
+            <div class="grupo-formulario">
+                <label for="telefono">Teléfono de contacto (Opcional):</label>
+                <input type="tel" id="telefono" name="telefono" placeholder="11 2345-6789">
+            </div>
+
+            <div class="grupo-formulario">
+                <label for="mensaje">¿En qué podemos ayudarte?</label>
+                <textarea id="mensaje" name="mensaje" rows="5" placeholder="Escribe aquí tu consulta sobre talles, envíos o stock..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn-enviar">Enviar Mensaje</button>
+        </form>
+    </main>
+
+    
+    <footer>
+        <p>📍 Envíos a todo el país | ✉️ hola@pequeñospasos.com</p>
+        <p>&copy; 2026 Pequeños Pasos Tienda. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>
