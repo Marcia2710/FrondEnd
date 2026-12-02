@@ -3,74 +3,157 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pequeños Pasos - Tienda de Ropa de Bebé</title>
-    <link rel="stylesheet" href="css/style.css">
+    <!-- SEO Básico -->
+    <meta name="description" content="Pequeños Pasos - Tienda online de ropa y accesorios de algodón orgánico para bebés.">
+    <meta name="keywords" content="ropa de bebe, tienda infantil, bodies, accesorios bebe, regalos nacimiento">
+    <meta name="author" content="Tu Nombre">
+    <title>Pequeños Pasos | Tienda de Ropa de Bebé</title>
+    
+    <!-- Google Fonts (Nunito) -->
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com/css2?family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
 
-    <!-- Cabecera de la tienda -->
     <header>
         <div class="logo">👶 Pequeños Pasos</div>
-        <nav>
+        <nav aria-label="Navegación principal">
             <ul>
-                <li><a href="inicio">Inicio</a></li>
-                <li><a href="productos">Productos</a></li>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="#productos">Productos</a></li>
+                <li><a href="#resenas">Reseñas</a></li>
                 <li><a href="contacto.html">Contacto</a></li>
+                <li>
+                    <button id="btn-abrir-carrito" class="btn-carrito-nav" aria-label="Ver carrito de compras">
+                        🛒 Carrito (<span id="contador-carrito">0</span>)
+                    </button>
+                </li>
             </ul>
         </nav>
     </header>
 
-    <!-- Banner Principal -->
-    <section class="hero" id="inicio">
-        <h1>Ropa mágica para los más pequeños</h1>
-        <p>Prendas de algodón 100% orgánico, suaves y seguras para su piel.</p>
-        <a href="#productos" class="btn-principal">Ver Catálogo</a>
+    <!-- Banner con propiedad background degradado -->
+       <!-- Carrusel Principal (Reemplaza al antiguo Hero) -->
+    <section class="carrusel" id="inicio" aria-label="Promociones destacadas">
+        <div class="carrusel-slides">
+            <!-- Slide 1 -->
+            <div class="slide activo" style="background: linear-gradient(135deg, #d6e5fa 0%, #fce1e4 100%);">
+                <div class="slide-contenido">
+                    <h1>Ropa mágica para los más pequeños</h1>
+                    <p>Prendas de algodón 100% orgánico, suaves y seguras para su piel.</p>
+                    <a href="#productos" class="btn-principal">Explorar Catálogo</a>
+                </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="slide" style="background: linear-gradient(135deg, #e2ece9 0%, #fff1e6 100%);">
+                <div class="slide-contenido">
+                    <h2>Nueva Colección Primavera - Verano</h2>
+                    <p>Diseños frescos, cómodos y llenos de ternura para cada día.</p>
+                    <a href="#productos" class="btn-principal">Ver Novedades</a>
+                </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="slide" style="background: linear-gradient(135deg, #fde2e4 0%, #e2ece9 100%);">
+                <div class="slide-contenido">
+                    <h2>Envíos gratis en compras mayores a $30.000</h2>
+                    <p>Preparamos cada paquete como un regalo especial hasta tu puerta.</p>
+                    <a href="contacto.html" class="btn-principal">Consultar Talles</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Botones Anterior / Siguiente -->
+        <button class="carrusel-btn prev" id="btn-prev" aria-label="Diapositiva anterior">&#10094;</button>
+        <button class="carrusel-btn next" id="btn-next" aria-label="Diapositiva siguiente">&#10095;</button>
+
+        <!-- Puntos indicadores -->
+        <div class="carrusel-indicadores" id="carrusel-indicadores">
+            <span class="punto activo" data-indice="0"></span>
+            <span class="punto" data-indice="1"></span>
+            <span class="punto" data-indice="2"></span>
+        </div>
     </section>
 
-    <!-- Catálogo de Productos -->
-    <main id="productos">
-        <h2>Nuestros Destacados</h2>
-        
-        <div class="contenedor-productos">
-            <!-- Producto 1 -->
-            <article class="tarjeta-producto">
-                <div class="imagen-placeholder">🧸 Body Algodón</div>
-                <h3>Body Nube Pastel</h3>
-                <p class="precio">$12.500</p>
-                <button class="btn-comprar">Agregar al carrito</button>
-            </article>
+    <main>
+        <!-- Sección Productos (Flexbox + Fetch API) -->
+        <section id="productos" class="seccion-contenedor">
+            <h2>Nuestros Productos</h2>
+            <p class="subtitulo">Catálogo cargado dinámicamente desde nuestra tienda</p>
+            <div id="contenedor-productos" class="flex-productos">
+                <!-- Los productos se cargarán aquí desde script.js -->
+                <p>Cargando productos...</p>
+            </div>
+        </section>
 
-            <!-- Producto 2 -->
-            <article class="tarjeta-producto">
-                <div class="imagen-placeholder">🐰 Enterito</div>
-                <h3>Enterito Orejitas</h3>
-                <p class="precio">$18.900</p>
-                <button class="btn-comprar">Agregar al carrito</button>
-            </article>
-
-            <!-- Producto 3 -->
-            <article class="tarjeta-producto">
-                <div class="imagen-placeholder">🧦 Set Medias</div>
-                <h3>Set de Medias Osito</h3>
-                <p class="precio">$6.200</p>
-                <button class="btn-comprar">Agregar al carrito</button>
-            </article>
-
-            <!-- Producto 4 -->
-            <article class="tarjeta-producto">
-                <div class="imagen-placeholder">🍼 Babero</div>
-                <h3>Babero Impermeable</h3>
-                <p class="precio">$4.500</p>
-                <button class="btn-comprar">Agregar al carrito</button>
-            </article>
-        </div>
+                     <!-- Sección Ubicación con Iframe (Cumple Punto 5: Multimedia / Iframe) -->
+        <section class="seccion-contenedor">
+            <h2>Visítanos en nuestro Showroom</h2>
+            <p class="subtitulo">Ven a conocer nuestras prendas y telas personalmente</p>
+            <div class="mapa-contenedor">
+                <iframe 
+                    src="https://google.com" 
+                    width="600" 
+                    height="350" 
+                    style="border:0;" 
+                    allowfullscreen="" 
+                    loading="lazy" 
+                    referrerpolicy="no-referrer-when-downgrade"
+                    title="Ubicación del Showroom de Pequeños Pasos">
+                </iframe>
+            </div>
+        </section>
+   
+        <!-- Sección Reseñas (CSS Grid - Punto 4) -->
+        <section id="resenas" class="seccion-contenedor">
+            <h2>Lo que dicen las familias</h2>
+            <div class="grid-resenas">
+                <article class="card-resena">
+                    <p>"La calidad de la tela es increíble, súper suave para la piel de mi recién nacido."</p>
+                    <h4>⭐⭐⭐⭐⭐ - Sofía M.</h4>
+                </article>
+                <article class="card-resena">
+                    <p>"El envío llegó súper rápido y presentado como un regalo hermoso. ¡Volveré a comprar!"</p>
+                    <h4>⭐⭐⭐⭐⭐ - Lucas G.</h4>
+                </article>
+                <article class="card-resena">
+                    <p>"Excelente atención por mensajes para ayudarme a elegir el talle correcto."</p>
+                    <h4>⭐⭐⭐⭐⭐ - Camila R.</h4>
+                </article>
+            </div>
+        </section>
     </main>
 
-    <!-- Pie de página fijo / contacto -->
-    <footer id="contacto">
+    <!-- Modal / Panel del Carrito de Compras  -->
+    <aside id="modal-carrito" class="modal-carrito oculto" aria-hidden="true">
+        <div class="carrito-contenido">
+            <div class="carrito-header">
+                <h3>Tu Carrito 🛍️</h3>
+                <button id="btn-cerrar-carrito" aria-label="Cerrar carrito">✖</button>
+            </div>
+            <div id="lista-carrito" class="lista-carrito">
+                <!-- Items dinámicos -->
+            </div>
+            <div class="carrito-footer">
+                <p class="total-texto">Total: $<span id="total-carrito">0.00</span></p>
+                <button id="btn-vaciar-carrito" class="btn-secundario">Vaciar</button>
+                <button id="btn-finalizar-compra" class="btn-comprar">Finalizar Compra</button>
+            </div>
+        </div>
+    </aside>
+
+    <!-- Notificación flotante (Mensajes DOM) -->
+    <div id="toast-mensaje" class="toast oculto" role="status"></div>
+
+    <footer>
         <p>📍 Envíos a todo el país | ✉️ hola@pequeñospasos.com</p>
         <p>&copy; 2026 Pequeños Pasos Tienda. Todos los derechos reservados.</p>
     </footer>
 
+    <script src="js/script.js"></script>
 </body>
 </html>

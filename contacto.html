@@ -3,31 +3,33 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contacto - Pequeños Pasos</title>
-    <link rel="stylesheet" href="css/style.css">
+    <meta name="description" content="Contacta con Pequeños Pasos para consultas sobre talles y envíos.">
+    <title>Contacto | Pequeños Pasos</title>
+    <link href="https://googleapis.com" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
 
-    <!-- Cabecera idéntica para mantener consistencia -->
     <header>
         <div class="logo">👶 Pequeños Pasos</div>
-        <nav>
+        <nav aria-label="Navegación principal">
             <ul>
                 <li><a href="index.html">Inicio</a></li>
                 <li><a href="index.html#productos">Productos</a></li>
+                <li><a href="index.html#resenas">Reseñas</a></li>
                 <li><a href="contacto.html">Contacto</a></li>
             </ul>
         </nav>
     </header>
 
-   
     <main class="contenedor-contacto">
         <h2>¿Tienes dudas o consultas?</h2>
-        <p class="subtitulo-contacto">Escríbenos y te responderemos lo antes posible con todo el amor del mundo.</p>
+        <p class="subtitulo">Escríbenos y te responderemos a la brevedad.</p>
 
-        <form action="#" method="POST" class="formulario-contacto">
+        <!-- Integración con Formspree -->
+        <form id="formulario-contacto" action="https://formspree.io" method="POST" class="formulario-contacto" novalidate>
             <div class="grupo-formulario">
-                <label for="nombre">Nombre de la mamá / papá / tutor:</label>
+                <label for="nombre">Nombre completo:</label>
                 <input type="text" id="nombre" name="nombre" placeholder="Ej. María López" required>
             </div>
 
@@ -37,24 +39,22 @@
             </div>
 
             <div class="grupo-formulario">
-                <label for="telefono">Teléfono de contacto (Opcional):</label>
-                <input type="tel" id="telefono" name="telefono" placeholder="11 2345-6789">
+                <label for="mensaje">Mensaje:</label>
+                <textarea id="mensaje" name="mensaje" rows="5" placeholder="Consulta sobre talles, envíos o stock..." required></textarea>
             </div>
 
-            <div class="grupo-formulario">
-                <label for="mensaje">¿En qué podemos ayudarte?</label>
-                <textarea id="mensaje" name="mensaje" rows="5" placeholder="Escribe aquí tu consulta sobre talles, envíos o stock..." required></textarea>
-            </div>
+            <p id="error-formulario" class="mensaje-error oculto"></p>
 
             <button type="submit" class="btn-enviar">Enviar Mensaje</button>
         </form>
     </main>
 
-    
     <footer>
-        <p>📍 Envíos a todo el país | ✉️ hola@pequeñospasos.com</p>
+        <p>📍 Envíos a todo el país | ✉️ hola@pequenospasos.com</p>
         <p>&copy; 2026 Pequeños Pasos Tienda. Todos los derechos reservados.</p>
     </footer>
 
+    <script src="js/script.js"></script>
 </body>
 </html>
+
