@@ -22,7 +22,7 @@ Proyecto final de desarrollo web frontend. Es una tienda online (e-commerce simu
 ## Estructura del Proyecto
 
 ```text
-pequenos-pasos/
+Frond_end/
 ├── index.html          # Página principal (Carrusel, Productos, Mapa, Reseñas y Carrito)
 ├── contacto.html       # Página independiente con formulario de contacto
 ├── README.md           # Documentación del proyecto
@@ -30,9 +30,9 @@ pequenos-pasos/
 │   └── styles.css      # Hoja de estilos principal y reglas responsivas
 └── js/
     └── script.js       # Lógica de interactividad, API, carrusel y carrito
-```
+
 
 ## Enlaces de Entrega
 
-* **Repositorio:** [Pegar aquí el link de tu repositorio público de GitHub]
-* **Sitio Web en Vivo:** [Pegar aquí el link generado por GitHub Pages]
+* **Repositorio:** [https://github.com/Marcia2710/FrondEnd.git]
+* **Sitio Web en Vivo:** [https://marcia2710.github.io/FrondEnd/]
